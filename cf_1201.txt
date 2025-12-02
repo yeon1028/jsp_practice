@@ -1,0 +1,43 @@
+< JSTL 비교연산자 >
+
+==	같다		eq
+!=	같지않다		ne
+empty	비었는지 확인	
+<	작다(미만)	lt
+>	크다(초과)	gt
+<=	이하		le
+>=	이상		ge
+
+
+
+파일 업로드
+- 한 게시글에 첨부파일이 여러개인 경우 -> DB 분리
+- 한 게시글에 첨부파일이 한 개인 경우	-> 테이블에 칼럼 추가
+- 프로젝트 내부에 저장할 경우	-> 
+- 프로젝트 외부에 저장할 경우	-> 외부에 저장경로 필요
+
+외부 라이브러리 추가
+commons-fileupload - 1.4
+commons-io	 - 2.11.0
+
+테이블에 칼럼 추가
+board => imagefile
+alter table board add imagefile varchar(500);
+
+title / writer / content + imagefile(DB에 경로저장)
+imagefile : 그림은 별도의 폴더 경로에 저장, DB에는 그 경로를 저장
+프로젝트 내부에 저장할 경우 -> 저장 폴더가 필요 (webapp 내부에 필요)
+
+File 객체를 생성하면 드라이브부터 -> 경로 -> 파일이름까지 하나의 객체로 생성
+
+
+
+
+
+
+
+
+
+
+
+

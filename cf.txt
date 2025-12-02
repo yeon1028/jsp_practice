@@ -1,0 +1,76 @@
+setvelt version 4.0 + jdk 11 +Tomcat 9.0.x
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+window -> preferences 설정
+1. jdk11 / compiler 11
+2. encoding => web, java 전부 utf-8 설정
+3. general => web browser => external :: Chrome 설정
+4. server(runtime environments) 등록 :: tomcat 9.0
+5. console 사이즈 조정 => 1000000 정도로 늘리기
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+[프로젝트 설정]
+
+프로젝트 우클릭 => properties
+1. java build path > jdk-11 / Java Compiler > 11
+2. project Facets => Dynamic Web Module(4.0) Java(11)로 변경 => runtimes 설정
+3. server 등록 => tomcat 9.0
+4. server 더블클릭 => HTTP port Number : 8089로 변경
+
+하단 서버 올리기
+port => 8080(인터넷도 8080을 쓰는 곳이 많기에 충돌이 자주 발생)
+paht = / 로 변경
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+mvnRepository 사이트에서 라이브러리 다운로드
+jstl-1.2
+mysql-connector-j 8.0.33
+mybatis 3.5.10
+log4j-api 2.18.0
+log4j-core 2.18.0
+log4j-slf4j-impl 2.18.0
+log4j-web 2.18.0
+slf4j-api 1.7.36
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+라이브러리 설정
+1. web.xml
+2. log4j.xml
+3. mybatis.xml
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+작업 패키지 구성
+jsp <-> controller <-> service <-> dao <-> DB
+
+java : 서버(DB)
+- controller : servlet class
+- service : impl / interface
+- repository(=dao) : impl / interface
+- orm(db설정) : 연결 clss / xml
+- mapper : xml
+- domain : class
+
+webapp : 화면구성파일 (jsp, css, js, image, font)
+- board(게시판)
+- user(회원정보)
+
+게시판 + 댓글 + 파일 + 로그인
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+게시판 DB 설정
+
+
+
+
+
+
+
+
+
+
